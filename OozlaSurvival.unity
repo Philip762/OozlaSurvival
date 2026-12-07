@@ -594136,6 +594136,7 @@ MonoBehaviour:
   Shrubs: 1
   Sky: 1
   IncludeInExport: []
+  EmbeddedMobyModelOverrides: []
   TieBrightness: 1.1
   ShrubBrightness: 1.1
   TfragBrightness: 1.1
@@ -730177,21 +730178,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a7581ed5df5210f499e7b3548ce5b8ee, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  CheckpointEnabled: 0
-  GateEnabled: 1
-  MessagerEnabled: 0
-  MoverEnabled: 0
-  PlatformEnabled: 0
-  ControllerEnabled: 0
-  LaserbeamEnabled: 1
-  LaserEnabled: 1
-  PvarPokeEnabled: 0
-  HackerorbEnabled: 0
-  RadarBlipEnabled: 1
-  HealthProxyEnabled: 0
-  LaunchStreamEnabled: 0
-  HoldableProxyEnabled: 0
-  SoulCollectorEnabled: 1
 --- !u!114 &2076932210
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -742605,7 +742591,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e17a2ccf71e902840ae1beca4d34117e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  MapVersion: 41
+  MapVersion: 42
   MapName: Oozla
   MapAuthor: Philip (nightowl)
   MapDescription: '\red\[HARD]\normal\
